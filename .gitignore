@@ -1,0 +1,12 @@
+# Compiled Binaries
+*.exe
+*.o
+*.out
+
+# VS Code Metadata
+.vscode/
+bin/
+obj/
+
+# MSYS2 / Environment specific
+*.stackdump
