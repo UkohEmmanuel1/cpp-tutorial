@@ -1,5 +1,5 @@
 // ============================================================
-//  C++ COMPLETE TUTORIAL — All W3Schools Topics Covered
+//  C++ COMPLETE TUTORIAL —  
 //  Author  : Emmanuel David
 //  Purpose : One-file reference / study guide with examples
 //  Compile : g++ -std=c++17 cpp_complete_tutorial.cpp -o tutorial
